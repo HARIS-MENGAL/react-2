@@ -1,0 +1,30 @@
+.home {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+  }
+  
+  .home-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: white;
+  }
+  
+  .home-header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .home-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+  }
+  
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    padding: 1rem 0;
+  }
